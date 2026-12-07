@@ -1,2 +1,1 @@
-# atelier-git-binome
-Membres: Mohamed Taafirt et El boutaybi Mohamed Amine 
+# Atelier Git en binôme
